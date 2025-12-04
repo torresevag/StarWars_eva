@@ -1,17 +1,19 @@
 import { Link } from "react-router-dom";
+import {Favorites} from "./Favorites"
 
 export const Navbar = () => {
 
 	return (
-		<nav className="navbar navbar-light bg-light">
+		<nav className="navbar">
 			<div className="container">
 				<Link to="/">
-					<span className="navbar-brand mb-0 h1">React Boilerplate</span>
+					
+					<span className="navbar-brand mb-0 h1"><img className="logo-nav"  src="https://img.icons8.com/?size=100&id=21576&format=png&color=000000"></img></span>
 				</Link>
 				<div className="ml-auto">
-					<Link to="/demo">
-						<button className="btn btn-primary">Check the Context in action</button>
-					</Link>
+					
+					<Favorites/>
+					
 				</div>
 			</div>
 		</nav>
